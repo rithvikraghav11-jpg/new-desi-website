@@ -1,0 +1,2 @@
+# New Desi Tadka
+Open index.html locally. Upload the contents of this folder to a GitHub repository and import it in Vercel. Select Other framework, no build command, root directory as output. No dependencies. Original logo is assets/logo.webp. Edit the menu and restaurant object in script.js with verified dishes, address, hours, phone and maps link before publishing. The current dishes are samples, not a verified menu. No booking or ordering backend is included.
